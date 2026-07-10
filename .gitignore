@@ -1,3 +1,8 @@
+# --- esorag ---
+# Your personal library and the built index stay local (not redistributed).
+documents/
+.esorag/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
